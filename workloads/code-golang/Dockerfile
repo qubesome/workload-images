@@ -32,7 +32,7 @@ RUN mkdir -p /home/coder/git && \
 # renovate: datasource=github-tags depName=mvdan/gofumpt
 ENV GOFUMPT_VERSION=v0.12.0
 # renovate: datasource=github-tags depName=golangci/golangci-lint
-ENV GOLANGCI_VERSION=v2.15.0
+ENV GOLANGCI_VERSION=v2.16.0
 # renovate: datasource=github-tags depName=golang/tools extractVersion=^gopls/(?<version>v?.*)$
 ENV GOPLS_VERSION=v0.25.0
 # renovate: datasource=github-tags depName=go-delve/delve
